@@ -29,3 +29,10 @@ screenshot*.png
 # OS
 .DS_Store
 Thumbs.db
+
+.DS_Store
+.env
+.env.*
+*.log
+__pycache__/
+.monetization-tmp/

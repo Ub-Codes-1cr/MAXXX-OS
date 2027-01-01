@@ -1,0 +1,6 @@
+name = "maxxx-os-api"
+main = "worker.js"
+compatibility_date = "2027-01-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://maxxx-os.pages.dev"
